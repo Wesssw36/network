@@ -11,7 +11,7 @@ class Protocol extends ModularModuleClass {
         super();
     }
     load() {
-        this.message("Module has been initialized!");
+        this.message("Module has been initialiized!");
     }
     parse(returned) {
         // first, attempt to JSON parse the returned data message
